@@ -1,0 +1,6 @@
+.player-image {
+  width: 150px;         /* fixed width */
+  height: 150px;        /* fixed height */
+  border-radius: 8px;
+  object-fit: cover;    /* crop to fit */
+}
